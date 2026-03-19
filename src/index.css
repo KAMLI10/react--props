@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(
+    to right,
+    #5b23df,
+    #0e2eb9
+  ); /* deep purple-blue */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main-title {
+  color: white; /* or any color you want */
+  text-align: center;
+  margin: 20px;
+}
+
+/* Container for all player cards */
+.players-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Individual player card - reduced size */
+.player-card {
+  width: 14rem;
+  margin: 15px;
+  background: linear-gradient(to bottom right, #150241, #6227f8);
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s; /* subtle hover effect */
+}
+
+/* Hover effect to make it interactive */
+.player-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Player image inside card */
+.player-card img {
+  height: 200px; /* smaller image */
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Card text */
+.player-card .card-body p {
+  margin: 4px 0;
+  font-size: 0.9rem; /* smaller text */
+}
